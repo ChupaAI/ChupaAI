@@ -41,10 +41,32 @@ The agent team built and shipped a security hardening rollout for the live site:
 
 An agent whose only job is to work through venues that are still missing data, find the official source, and propose an update for review before anything is published. Each venue can take many searches and several sources to settle, which is where I hit Grok Bot usage limits today.
 
+## Also building: Lantern, a private finance app (open source once built)
+
+I'm not a software engineer. I'm building my own tools with AI instead of paying for another SaaS subscription, and **Lantern** is the clearest example.
+
+**Lantern** is a native macOS app that keeps your finances private and on your own machine, in an encrypted local database:
+
+- imports statements from your bank, credit card and brokerage accounts
+- organizes accounts by type, so you can see how your money is spread across tax-advantaged and taxable accounts
+- helps with refinancing and optimizing your finances
+- helps plan how to pass wealth to the next generation
+
+Lantern is in active development. **It will be released as open source once it's built**, so anyone can run it without handing their financial data to a third party.
+
+### Why this matters for Grok
+
+Lantern shows the whole loop: someone who is not a developer can direct a team of AI agents to plan, build, security-review and test real software. Grok writes the code, and Grok Bot agents coordinate the work, review every change, and run a security check before anything new is installed. The builder sets direction and approves what ships.
+
+### The catch: tokens
+
+Building this way isn't free. Every feature, review round and security check costs tokens, and real software takes many rounds. **Token limits are the bottleneck**, not ideas and not willingness to build. More Grok capacity goes straight into shipping Ride Nearby faster and getting Lantern to its open-source release.
+
 ## Roadmap
 
 With a lot more token usage, I could:
 
+- finish **Lantern** and release it as **open source**
 - add **camping** information
 - add **bike shops**
 - add **emergency services** information
